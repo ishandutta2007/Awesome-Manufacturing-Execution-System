@@ -56,6 +56,7 @@ The SaaS and commercial MES market ranges from enterprise suites to agile no-cod
 | **[Tulip](https://tulip.co/)** | No-code frontline operations platform for building custom shop-floor apps & work instructions. | **~$1.0 Billion** (Valuation / Series C Unicorn) | **$1,200 / station / year** (Standard Tier) | **30-day free trial** (Full feature access) |
 | **[Critical Manufacturing](https://www.criticalmanufacturing.com/)** | Cloud-native MES for high-tech, electronics, medical devices, and complex discrete plants. | **~$100 Million+** (Subsidiary of ASMPT group) | Commercial tier starts ~$8,000 / year | No free tier; scheduled demo |
 | **[Sepasoft MES (Ignition)](https://inductiveautomation.com/)** | Flexible MES modules built on Inductive Automation's Ignition SCADA platform. | **~$50 Million+** (Inductive Automation ecosystem) | **$2,150 / module** (One-time license) | **Unlimited free trial** (2-hour auto-reset runtime) |
+| **[Produktionsbuddy](https://anesda-nord.de/produktionsbuddy)** | Modular, locally hosted production planning, warehouse and shop-floor data capture; documented lot traceability. Integration is scoped per project. | Not publicly stated | Not publicly stated | No public trial terms stated |
 
 ---
 
